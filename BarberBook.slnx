@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BarberBook.API/BarberBook.API.csproj" />
+  <Project Path="BarberBook.Business/BarberBook.Business.csproj" />
+  <Project Path="BarberBook.Data/BarberBook.Data.csproj" />
+  <Project Path="BarberBook.Domain/BarberBook.Domain.csproj" />
+  <Project Path="BarberBook.WinForms/BarberBook.WinForms.csproj" />
+</Solution>

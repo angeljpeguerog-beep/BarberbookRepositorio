@@ -1,0 +1,6 @@
+@BarberBook.API_HostAddress = http://localhost:5293
+
+GET {{BarberBook.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
